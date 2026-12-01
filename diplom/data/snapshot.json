@@ -1,7 +1,3702 @@
 {
-  "generated_at": "2026-12-01T11:41:47.004219+00:00",
-  "source": "PostgreSQL + Python (Pandas, SciPy, statsmodels)",
-  "faculties_count": 0,
-  "programs_count": 0,
-  "programs": []
+  "schema_version": "1.0",
+  "generated_at": "2026-12-01T12:16:50.437886+00:00",
+  "source": "Демонстрационный набор проекта",
+  "metadata": {
+    "dataset_id": "bmstu-applicant-demo-v1",
+    "schema_version": "1.0",
+    "is_demo": true,
+    "source_description": "Демонстрационный набор проекта",
+    "disclaimer": "Демонстрационные данные. Показатели приёма и учебные планы подготовлены для проверки платформы и не подтверждены официальными документами МГТУ им. Н.Э. Баумана.",
+    "admission_years": [
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "tuition_reference_year": 2025,
+    "curriculum_kind": "demonstration",
+    "curriculum_rules_note": "В демонстрационном наборе трудоёмкость в часах вычислена по правилу 1 ЗЕ = 36 академических часов. Счётчик «Позиций учебного плана» включает дисциплины по семестрам, практики и итоговую аттестацию (ВКР) как компоненты плана.",
+    "generated_at": "2026-12-01T12:16:50.437886+00:00"
+  },
+  "available_years": [
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "faculties_count": 3,
+  "programs_count": 7,
+  "faculties": [
+    {
+      "id": 3,
+      "code": "ИБМ",
+      "name": "Инженерный бизнес и менеджмент",
+      "departments": [
+        {
+          "id": 6,
+          "code": "ИБМ3",
+          "name": "Кафедра ИБМ3",
+          "programs": [
+            {
+              "id": 106,
+              "faculty_id": 3,
+              "faculty_code": "ИБМ",
+              "faculty_name": "Инженерный бизнес и менеджмент",
+              "department_id": 6,
+              "department_code": "ИБМ3",
+              "department_name": "Кафедра ИБМ3",
+              "direction_code": "38.03.05",
+              "name": "Бизнес-информатика",
+              "degree_level": "Бакалавриат",
+              "duration_years": 4.0,
+              "tuition_fee_per_year": 390000,
+              "entrance_exams": "Русский язык; профильная математика; информатика",
+              "available_years": [
+                2022,
+                2023,
+                2024,
+                2025
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "code": "ИУ",
+      "name": "Информатика и системы управления",
+      "departments": [
+        {
+          "id": 1,
+          "code": "ИУ5",
+          "name": "Кафедра ИУ5",
+          "programs": [
+            {
+              "id": 101,
+              "faculty_id": 1,
+              "faculty_code": "ИУ",
+              "faculty_name": "Информатика и системы управления",
+              "department_id": 1,
+              "department_code": "ИУ5",
+              "department_name": "Кафедра ИУ5",
+              "direction_code": "09.03.01",
+              "name": "Автоматизированные системы обработки информации и управления",
+              "degree_level": "Бакалавриат",
+              "duration_years": 4.0,
+              "tuition_fee_per_year": 420000,
+              "entrance_exams": "Русский язык; профильная математика; информатика",
+              "available_years": [
+                2022,
+                2023,
+                2024,
+                2025
+              ]
+            },
+            {
+              "id": 107,
+              "faculty_id": 1,
+              "faculty_code": "ИУ",
+              "faculty_name": "Информатика и системы управления",
+              "department_id": 1,
+              "department_code": "ИУ5",
+              "department_name": "Кафедра ИУ5",
+              "direction_code": "09.03.01",
+              "name": "Информационные системы и анализ данных",
+              "degree_level": "Бакалавриат",
+              "duration_years": 4.0,
+              "tuition_fee_per_year": 435000,
+              "entrance_exams": "Русский язык; профильная математика; информатика",
+              "available_years": [
+                2022,
+                2023,
+                2024,
+                2025
+              ]
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "code": "ИУ6",
+          "name": "Кафедра ИУ6",
+          "programs": [
+            {
+              "id": 102,
+              "faculty_id": 1,
+              "faculty_code": "ИУ",
+              "faculty_name": "Информатика и системы управления",
+              "department_id": 2,
+              "department_code": "ИУ6",
+              "department_name": "Кафедра ИУ6",
+              "direction_code": "09.03.01",
+              "name": "Вычислительные системы и сети",
+              "degree_level": "Бакалавриат",
+              "duration_years": 4.0,
+              "tuition_fee_per_year": 430000,
+              "entrance_exams": "Русский язык; профильная математика; информатика",
+              "available_years": [
+                2022,
+                2023,
+                2024,
+                2025
+              ]
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "code": "ИУ7",
+          "name": "Кафедра ИУ7",
+          "programs": [
+            {
+              "id": 103,
+              "faculty_id": 1,
+              "faculty_code": "ИУ",
+              "faculty_name": "Информатика и системы управления",
+              "department_id": 3,
+              "department_code": "ИУ7",
+              "department_name": "Кафедра ИУ7",
+              "direction_code": "09.03.04",
+              "name": "Программная инженерия",
+              "degree_level": "Бакалавриат",
+              "duration_years": 4.0,
+              "tuition_fee_per_year": 440000,
+              "entrance_exams": "Русский язык; профильная математика; информатика",
+              "available_years": [
+                2022,
+                2023,
+                2024,
+                2025
+              ]
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "code": "ИУ9",
+          "name": "Кафедра ИУ9",
+          "programs": [
+            {
+              "id": 104,
+              "faculty_id": 1,
+              "faculty_code": "ИУ",
+              "faculty_name": "Информатика и системы управления",
+              "department_id": 4,
+              "department_code": "ИУ9",
+              "department_name": "Кафедра ИУ9",
+              "direction_code": "01.03.02",
+              "name": "Прикладная математика и информатика",
+              "degree_level": "Бакалавриат",
+              "duration_years": 4.0,
+              "tuition_fee_per_year": 415000,
+              "entrance_exams": "Русский язык; профильная математика; информатика",
+              "available_years": [
+                2022,
+                2023,
+                2024,
+                2025
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "code": "ФН",
+      "name": "Фундаментальные науки",
+      "departments": [
+        {
+          "id": 5,
+          "code": "ФН11",
+          "name": "Кафедра ФН11",
+          "programs": [
+            {
+              "id": 105,
+              "faculty_id": 2,
+              "faculty_code": "ФН",
+              "faculty_name": "Фундаментальные науки",
+              "department_id": 5,
+              "department_code": "ФН11",
+              "department_name": "Кафедра ФН11",
+              "direction_code": "02.03.01",
+              "name": "Математика и компьютерные науки",
+              "degree_level": "Бакалавриат",
+              "duration_years": 4.0,
+              "tuition_fee_per_year": 395000,
+              "entrance_exams": "Русский язык; профильная математика; информатика",
+              "available_years": [
+                2022,
+                2023,
+                2024,
+                2025
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "programs": [
+    {
+      "id": 101,
+      "faculty_id": 1,
+      "faculty_code": "ИУ",
+      "faculty_name": "Информатика и системы управления",
+      "department_id": 1,
+      "department_code": "ИУ5",
+      "department_name": "Кафедра ИУ5",
+      "direction_code": "09.03.01",
+      "name": "Автоматизированные системы обработки информации и управления",
+      "degree_level": "Бакалавриат",
+      "duration_years": 4.0,
+      "tuition_fee_per_year": 420000,
+      "tuition_reference_year": 2025,
+      "entrance_exams": "Русский язык; профильная математика; информатика",
+      "admission_stats": [
+        {
+          "year": 2022,
+          "budget_places": 80,
+          "paid_places": 35,
+          "passing_score": 268
+        },
+        {
+          "year": 2023,
+          "budget_places": 90,
+          "paid_places": 40,
+          "passing_score": 274
+        },
+        {
+          "year": 2024,
+          "budget_places": 90,
+          "paid_places": 40,
+          "passing_score": 279
+        },
+        {
+          "year": 2025,
+          "budget_places": 95,
+          "paid_places": 45,
+          "passing_score": 282
+        }
+      ],
+      "average_passing_score": 275.75,
+      "years_counted": 4,
+      "average_period_start": 2022,
+      "average_period_end": 2025,
+      "curriculum_items_count": 57,
+      "total_credits": 240.0,
+      "categories": [
+        {
+          "category": "Математические",
+          "credits": 48.0,
+          "share_pct": 20.0,
+          "items_count": 10
+        },
+        {
+          "category": "ИТ и программирование",
+          "credits": 66.0,
+          "share_pct": 27.5,
+          "items_count": 14
+        },
+        {
+          "category": "Инженерные и естественно-научные",
+          "credits": 36.0,
+          "share_pct": 15.0,
+          "items_count": 8
+        },
+        {
+          "category": "Профильные (специальные)",
+          "credits": 54.0,
+          "share_pct": 22.5,
+          "items_count": 12
+        },
+        {
+          "category": "Экономические и управленческие",
+          "credits": 12.0,
+          "share_pct": 5.0,
+          "items_count": 4
+        },
+        {
+          "category": "Гуманитарные и общие",
+          "credits": 24.0,
+          "share_pct": 10.0,
+          "items_count": 9
+        }
+      ],
+      "disciplines": [
+        {
+          "name": "Иностранный язык (базовый курс)",
+          "category": "Гуманитарные и общие",
+          "semester": 1,
+          "hours": 108,
+          "credits": 3.0
+        },
+        {
+          "name": "История России",
+          "category": "Гуманитарные и общие",
+          "semester": 1,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Основы программирования",
+          "category": "ИТ и программирование",
+          "semester": 1,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Инженерная графика",
+          "category": "Инженерные и естественно-научные",
+          "semester": 1,
+          "hours": 108,
+          "credits": 3.0
+        },
+        {
+          "name": "Физика (механика)",
+          "category": "Инженерные и естественно-научные",
+          "semester": 1,
+          "hours": 108,
+          "credits": 3.0
+        },
+        {
+          "name": "Линейная алгебра и аналитическая геометрия",
+          "category": "Математические",
+          "semester": 1,
+          "hours": 180,
+          "credits": 5.0
+        },
+        {
+          "name": "Математический анализ (семестр 1)",
+          "category": "Математические",
+          "semester": 1,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Иностранный язык (профессиональный курс)",
+          "category": "Гуманитарные и общие",
+          "semester": 2,
+          "hours": 108,
+          "credits": 3.0
+        },
+        {
+          "name": "Физическая культура и спорт",
+          "category": "Гуманитарные и общие",
+          "semester": 2,
+          "hours": 72,
+          "credits": 2.0
+        },
+        {
+          "name": "Алгоритмы и структуры данных (часть 1)",
+          "category": "ИТ и программирование",
+          "semester": 2,
+          "hours": 108,
+          "credits": 3.0
+        },
+        {
+          "name": "Объектно-ориентированное программирование",
+          "category": "ИТ и программирование",
+          "semester": 2,
+          "hours": 180,
+          "credits": 5.0
+        },
+        {
+          "name": "Физика (электричество и магнетизм)",
+          "category": "Инженерные и естественно-научные",
+          "semester": 2,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Дискретная математика",
+          "category": "Математические",
+          "semester": 2,
+          "hours": 180,
+          "credits": 5.0
+        },
+        {
+          "name": "Математический анализ (семестр 2)",
+          "category": "Математические",
+          "semester": 2,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Философия",
+          "category": "Гуманитарные и общие",
+          "semester": 3,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Алгоритмы и структуры данных (часть 2)",
+          "category": "ИТ и программирование",
+          "semester": 3,
+          "hours": 180,
+          "credits": 5.0
+        },
+        {
+          "name": "Операционные системы",
+          "category": "ИТ и программирование",
+          "semester": 3,
+          "hours": 180,
+          "credits": 5.0
+        },
+        {
+          "name": "Электротехника",
+          "category": "Инженерные и естественно-научные",
+          "semester": 3,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Дифференциальные уравнения",
+          "category": "Математические",
+          "semester": 3,
+          "hours": 180,
+          "credits": 5.0
+        },
+        {
+          "name": "Теория вероятностей",
+          "category": "Математические",
+          "semester": 3,
+          "hours": 180,
+          "credits": 5.0
+        },
+        {
+          "name": "Иностранный язык для делового общения",
+          "category": "Гуманитарные и общие",
+          "semester": 4,
+          "hours": 72,
+          "credits": 2.0
+        },
+        {
+          "name": "Базы данных (основы проектирования)",
+          "category": "ИТ и программирование",
+          "semester": 4,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Веб-технологии",
+          "category": "ИТ и программирование",
+          "semester": 4,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Метрология и стандартизация",
+          "category": "Инженерные и естественно-научные",
+          "semester": 4,
+          "hours": 108,
+          "credits": 3.0
+        },
+        {
+          "name": "Электроника и схемотехника",
+          "category": "Инженерные и естественно-научные",
+          "semester": 4,
+          "hours": 180,
+          "credits": 5.0
+        },
+        {
+          "name": "Математическая логика",
+          "category": "Математические",
+          "semester": 4,
+          "hours": 108,
+          "credits": 3.0
+        },
+        {
+          "name": "Математическая статистика",
+          "category": "Математические",
+          "semester": 4,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Численные методы",
+          "category": "Математические",
+          "semester": 4,
+          "hours": 108,
+          "credits": 3.0
+        },
+        {
+          "name": "Русский язык и культура научной речи",
+          "category": "Гуманитарные и общие",
+          "semester": 5,
+          "hours": 72,
+          "credits": 2.0
+        },
+        {
+          "name": "Базы данных (распределённые СУБД)",
+          "category": "ИТ и программирование",
+          "semester": 5,
+          "hours": 180,
+          "credits": 5.0
+        },
+        {
+          "name": "Компьютерные сети",
+          "category": "ИТ и программирование",
+          "semester": 5,
+          "hours": 180,
+          "credits": 5.0
+        },
+        {
+          "name": "Цифровые устройства и микропроцессоры",
+          "category": "Инженерные и естественно-научные",
+          "semester": 5,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Методы оптимизации",
+          "category": "Математические",
+          "semester": 5,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Системный анализ",
+          "category": "Профильные (специальные)",
+          "semester": 5,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Экономика предприятия",
+          "category": "Экономические и управленческие",
+          "semester": 5,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Социология и инженерная этика",
+          "category": "Гуманитарные и общие",
+          "semester": 6,
+          "hours": 72,
+          "credits": 2.0
+        },
+        {
+          "name": "Анализ данных на Python",
+          "category": "ИТ и программирование",
+          "semester": 6,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Информационная безопасность",
+          "category": "ИТ и программирование",
+          "semester": 6,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Теория сигналов и систем",
+          "category": "Инженерные и естественно-научные",
+          "semester": 6,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Автоматизированное управление",
+          "category": "Профильные (специальные)",
+          "semester": 6,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Проектирование информационных систем",
+          "category": "Профильные (специальные)",
+          "semester": 6,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Учебная практика (компонент плана)",
+          "category": "Профильные (специальные)",
+          "semester": 6,
+          "hours": 72,
+          "credits": 2.0
+        },
+        {
+          "name": "Правоведение",
+          "category": "Экономические и управленческие",
+          "semester": 6,
+          "hours": 72,
+          "credits": 2.0
+        },
+        {
+          "name": "Безопасность жизнедеятельности",
+          "category": "Гуманитарные и общие",
+          "semester": 7,
+          "hours": 72,
+          "credits": 2.0
+        },
+        {
+          "name": "Машинное обучение (базовый курс)",
+          "category": "ИТ и программирование",
+          "semester": 7,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Распределённые вычисления",
+          "category": "ИТ и программирование",
+          "semester": 7,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Корпоративные информационные системы",
+          "category": "Профильные (специальные)",
+          "semester": 7,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Моделирование систем управления",
+          "category": "Профильные (специальные)",
+          "semester": 7,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Научно-исследовательская работа (компонент плана)",
+          "category": "Профильные (специальные)",
+          "semester": 7,
+          "hours": 72,
+          "credits": 2.0
+        },
+        {
+          "name": "Теория автоматического управления",
+          "category": "Профильные (специальные)",
+          "semester": 7,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Управление проектами",
+          "category": "Экономические и управленческие",
+          "semester": 7,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Облачные технологии обработки данных",
+          "category": "ИТ и программирование",
+          "semester": 8,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Интеграция систем управления",
+          "category": "Профильные (специальные)",
+          "semester": 8,
+          "hours": 108,
+          "credits": 3.0
+        },
+        {
+          "name": "Надёжность и диагностика АСОИУ",
+          "category": "Профильные (специальные)",
+          "semester": 8,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Подготовка и защита ВКР (компонент плана)",
+          "category": "Профильные (специальные)",
+          "semester": 8,
+          "hours": 324,
+          "credits": 9.0
+        },
+        {
+          "name": "Производственная практика (компонент плана)",
+          "category": "Профильные (специальные)",
+          "semester": 8,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Инженерный менеджмент",
+          "category": "Экономические и управленческие",
+          "semester": 8,
+          "hours": 72,
+          "credits": 2.0
+        }
+      ],
+      "disciplines_count": 57,
+      "score_stats": {
+        "years_count": 4,
+        "mean": 275.75,
+        "variance": 37.58,
+        "std_dev": 6.13,
+        "ci_95_low": 265.99,
+        "ci_95_high": 285.51
+      },
+      "category_shares_by_credits": {
+        "Математические": 20.0,
+        "ИТ и программирование": 27.5,
+        "Инженерные и естественно-научные": 15.0,
+        "Профильные (специальные)": 22.5,
+        "Экономические и управленческие": 5.0,
+        "Гуманитарные и общие": 10.0
+      }
+    },
+    {
+      "id": 102,
+      "faculty_id": 1,
+      "faculty_code": "ИУ",
+      "faculty_name": "Информатика и системы управления",
+      "department_id": 2,
+      "department_code": "ИУ6",
+      "department_name": "Кафедра ИУ6",
+      "direction_code": "09.03.01",
+      "name": "Вычислительные системы и сети",
+      "degree_level": "Бакалавриат",
+      "duration_years": 4.0,
+      "tuition_fee_per_year": 430000,
+      "tuition_reference_year": 2025,
+      "entrance_exams": "Русский язык; профильная математика; информатика",
+      "admission_stats": [
+        {
+          "year": 2022,
+          "budget_places": 85,
+          "paid_places": 30,
+          "passing_score": 264
+        },
+        {
+          "year": 2023,
+          "budget_places": 90,
+          "paid_places": 35,
+          "passing_score": 269
+        },
+        {
+          "year": 2024,
+          "budget_places": 90,
+          "paid_places": 35,
+          "passing_score": 273
+        },
+        {
+          "year": 2025,
+          "budget_places": 100,
+          "paid_places": 40,
+          "passing_score": 277
+        }
+      ],
+      "average_passing_score": 270.75,
+      "years_counted": 4,
+      "average_period_start": 2022,
+      "average_period_end": 2025,
+      "curriculum_items_count": 57,
+      "total_credits": 240.0,
+      "categories": [
+        {
+          "category": "Математические",
+          "credits": 42.0,
+          "share_pct": 17.5,
+          "items_count": 9
+        },
+        {
+          "category": "ИТ и программирование",
+          "credits": 60.0,
+          "share_pct": 25.0,
+          "items_count": 13
+        },
+        {
+          "category": "Инженерные и естественно-научные",
+          "credits": 54.0,
+          "share_pct": 22.5,
+          "items_count": 12
+        },
+        {
+          "category": "Профильные (специальные)",
+          "credits": 48.0,
+          "share_pct": 20.0,
+          "items_count": 10
+        },
+        {
+          "category": "Экономические и управленческие",
+          "credits": 12.0,
+          "share_pct": 5.0,
+          "items_count": 4
+        },
+        {
+          "category": "Гуманитарные и общие",
+          "credits": 24.0,
+          "share_pct": 10.0,
+          "items_count": 9
+        }
+      ],
+      "disciplines": [
+        {
+          "name": "Иностранный язык (базовый курс)",
+          "category": "Гуманитарные и общие",
+          "semester": 1,
+          "hours": 108,
+          "credits": 3.0
+        },
+        {
+          "name": "История России",
+          "category": "Гуманитарные и общие",
+          "semester": 1,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Основы программирования",
+          "category": "ИТ и программирование",
+          "semester": 1,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Инженерная графика",
+          "category": "Инженерные и естественно-научные",
+          "semester": 1,
+          "hours": 108,
+          "credits": 3.0
+        },
+        {
+          "name": "Физика (механика)",
+          "category": "Инженерные и естественно-научные",
+          "semester": 1,
+          "hours": 108,
+          "credits": 3.0
+        },
+        {
+          "name": "Линейная алгебра и аналитическая геометрия",
+          "category": "Математические",
+          "semester": 1,
+          "hours": 180,
+          "credits": 5.0
+        },
+        {
+          "name": "Математический анализ (семестр 1)",
+          "category": "Математические",
+          "semester": 1,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Иностранный язык (профессиональный курс)",
+          "category": "Гуманитарные и общие",
+          "semester": 2,
+          "hours": 108,
+          "credits": 3.0
+        },
+        {
+          "name": "Физическая культура и спорт",
+          "category": "Гуманитарные и общие",
+          "semester": 2,
+          "hours": 72,
+          "credits": 2.0
+        },
+        {
+          "name": "Объектно-ориентированное программирование",
+          "category": "ИТ и программирование",
+          "semester": 2,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Теоретическая механика",
+          "category": "Инженерные и естественно-научные",
+          "semester": 2,
+          "hours": 108,
+          "credits": 3.0
+        },
+        {
+          "name": "Физика (электричество и магнетизм)",
+          "category": "Инженерные и естественно-научные",
+          "semester": 2,
+          "hours": 180,
+          "credits": 5.0
+        },
+        {
+          "name": "Дискретная математика",
+          "category": "Математические",
+          "semester": 2,
+          "hours": 180,
+          "credits": 5.0
+        },
+        {
+          "name": "Математический анализ (семестр 2)",
+          "category": "Математические",
+          "semester": 2,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Философия",
+          "category": "Гуманитарные и общие",
+          "semester": 3,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Алгоритмы и структуры данных",
+          "category": "ИТ и программирование",
+          "semester": 3,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Операционные системы",
+          "category": "ИТ и программирование",
+          "semester": 3,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Физика (оптика и квантовая физика)",
+          "category": "Инженерные и естественно-научные",
+          "semester": 3,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Электротехника",
+          "category": "Инженерные и естественно-научные",
+          "semester": 3,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Дифференциальные уравнения",
+          "category": "Математические",
+          "semester": 3,
+          "hours": 180,
+          "credits": 5.0
+        },
+        {
+          "name": "Теория вероятностей",
+          "category": "Математические",
+          "semester": 3,
+          "hours": 180,
+          "credits": 5.0
+        },
+        {
+          "name": "Иностранный язык для делового общения",
+          "category": "Гуманитарные и общие",
+          "semester": 4,
+          "hours": 72,
+          "credits": 2.0
+        },
+        {
+          "name": "Базы данных",
+          "category": "ИТ и программирование",
+          "semester": 4,
+          "hours": 180,
+          "credits": 5.0
+        },
+        {
+          "name": "Системное программирование на C/C++",
+          "category": "ИТ и программирование",
+          "semester": 4,
+          "hours": 180,
+          "credits": 5.0
+        },
+        {
+          "name": "Цифровая схемотехника",
+          "category": "Инженерные и естественно-научные",
+          "semester": 4,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Электроника",
+          "category": "Инженерные и естественно-научные",
+          "semester": 4,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Математическая статистика",
+          "category": "Математические",
+          "semester": 4,
+          "hours": 108,
+          "credits": 3.0
+        },
+        {
+          "name": "Численные методы",
+          "category": "Математические",
+          "semester": 4,
+          "hours": 108,
+          "credits": 3.0
+        },
+        {
+          "name": "Русский язык и культура научной речи",
+          "category": "Гуманитарные и общие",
+          "semester": 5,
+          "hours": 72,
+          "credits": 2.0
+        },
+        {
+          "name": "Компьютерные сети (базовый курс)",
+          "category": "ИТ и программирование",
+          "semester": 5,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Параллельное программирование",
+          "category": "ИТ и программирование",
+          "semester": 5,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Микропроцессорные системы (часть 1)",
+          "category": "Инженерные и естественно-научные",
+          "semester": 5,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Теория сигналов и помехоустойчивое кодирование",
+          "category": "Инженерные и естественно-научные",
+          "semester": 5,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Теория графов и сетей",
+          "category": "Математические",
+          "semester": 5,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Экономика предприятия",
+          "category": "Экономические и управленческие",
+          "semester": 5,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Социология и инженерная этика",
+          "category": "Гуманитарные и общие",
+          "semester": 6,
+          "hours": 72,
+          "credits": 2.0
+        },
+        {
+          "name": "Веб-технологии и сетевые протоколы",
+          "category": "ИТ и программирование",
+          "semester": 6,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Информационная безопасность сетей",
+          "category": "ИТ и программирование",
+          "semester": 6,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Микропроцессорные системы (часть 2)",
+          "category": "Инженерные и естественно-научные",
+          "semester": 6,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Периферийные устройства и интерфейсы",
+          "category": "Инженерные и естественно-научные",
+          "semester": 6,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Архитектура ЭВМ",
+          "category": "Профильные (специальные)",
+          "semester": 6,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Учебная практика (компонент плана)",
+          "category": "Профильные (специальные)",
+          "semester": 6,
+          "hours": 72,
+          "credits": 2.0
+        },
+        {
+          "name": "Правоведение",
+          "category": "Экономические и управленческие",
+          "semester": 6,
+          "hours": 72,
+          "credits": 2.0
+        },
+        {
+          "name": "Безопасность жизнедеятельности",
+          "category": "Гуманитарные и общие",
+          "semester": 7,
+          "hours": 72,
+          "credits": 2.0
+        },
+        {
+          "name": "Облачная инфраструктура",
+          "category": "ИТ и программирование",
+          "semester": 7,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Распределённые вычисления",
+          "category": "ИТ и программирование",
+          "semester": 7,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Встраиваемые вычислительные системы",
+          "category": "Профильные (специальные)",
+          "semester": 7,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Вычислительные сети (маршрутизация)",
+          "category": "Профильные (специальные)",
+          "semester": 7,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Научно-исследовательская работа (компонент плана)",
+          "category": "Профильные (специальные)",
+          "semester": 7,
+          "hours": 72,
+          "credits": 2.0
+        },
+        {
+          "name": "Сетевое администрирование",
+          "category": "Профильные (специальные)",
+          "semester": 7,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Управление проектами",
+          "category": "Экономические и управленческие",
+          "semester": 7,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Программно-конфигурируемые сети",
+          "category": "ИТ и программирование",
+          "semester": 8,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Высокопроизводительные вычислительные комплексы",
+          "category": "Профильные (специальные)",
+          "semester": 8,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Диагностика вычислительных систем",
+          "category": "Профильные (специальные)",
+          "semester": 8,
+          "hours": 108,
+          "credits": 3.0
+        },
+        {
+          "name": "Подготовка и защита ВКР (компонент плана)",
+          "category": "Профильные (специальные)",
+          "semester": 8,
+          "hours": 324,
+          "credits": 9.0
+        },
+        {
+          "name": "Производственная практика (компонент плана)",
+          "category": "Профильные (специальные)",
+          "semester": 8,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Инженерный менеджмент",
+          "category": "Экономические и управленческие",
+          "semester": 8,
+          "hours": 72,
+          "credits": 2.0
+        }
+      ],
+      "disciplines_count": 57,
+      "score_stats": {
+        "years_count": 4,
+        "mean": 270.75,
+        "variance": 30.92,
+        "std_dev": 5.56,
+        "ci_95_low": 261.9,
+        "ci_95_high": 279.6
+      },
+      "category_shares_by_credits": {
+        "Математические": 17.5,
+        "ИТ и программирование": 25.0,
+        "Инженерные и естественно-научные": 22.5,
+        "Профильные (специальные)": 20.0,
+        "Экономические и управленческие": 5.0,
+        "Гуманитарные и общие": 10.0
+      }
+    },
+    {
+      "id": 103,
+      "faculty_id": 1,
+      "faculty_code": "ИУ",
+      "faculty_name": "Информатика и системы управления",
+      "department_id": 3,
+      "department_code": "ИУ7",
+      "department_name": "Кафедра ИУ7",
+      "direction_code": "09.03.04",
+      "name": "Программная инженерия",
+      "degree_level": "Бакалавриат",
+      "duration_years": 4.0,
+      "tuition_fee_per_year": 440000,
+      "tuition_reference_year": 2025,
+      "entrance_exams": "Русский язык; профильная математика; информатика",
+      "admission_stats": [
+        {
+          "year": 2022,
+          "budget_places": 60,
+          "paid_places": 35,
+          "passing_score": 279
+        },
+        {
+          "year": 2023,
+          "budget_places": 65,
+          "paid_places": 40,
+          "passing_score": 284
+        },
+        {
+          "year": 2024,
+          "budget_places": 70,
+          "paid_places": 45,
+          "passing_score": 289
+        },
+        {
+          "year": 2025,
+          "budget_places": 75,
+          "paid_places": 45,
+          "passing_score": 292
+        }
+      ],
+      "average_passing_score": 286.0,
+      "years_counted": 4,
+      "average_period_start": 2022,
+      "average_period_end": 2025,
+      "curriculum_items_count": 56,
+      "total_credits": 240.0,
+      "categories": [
+        {
+          "category": "Математические",
+          "credits": 42.0,
+          "share_pct": 17.5,
+          "items_count": 9
+        },
+        {
+          "category": "ИТ и программирование",
+          "credits": 90.0,
+          "share_pct": 37.5,
+          "items_count": 17
+        },
+        {
+          "category": "Инженерные и естественно-научные",
+          "credits": 18.0,
+          "share_pct": 7.5,
+          "items_count": 5
+        },
+        {
+          "category": "Профильные (специальные)",
+          "credits": 54.0,
+          "share_pct": 22.5,
+          "items_count": 12
+        },
+        {
+          "category": "Экономические и управленческие",
+          "credits": 12.0,
+          "share_pct": 5.0,
+          "items_count": 4
+        },
+        {
+          "category": "Гуманитарные и общие",
+          "credits": 24.0,
+          "share_pct": 10.0,
+          "items_count": 9
+        }
+      ],
+      "disciplines": [
+        {
+          "name": "Иностранный язык (базовый курс)",
+          "category": "Гуманитарные и общие",
+          "semester": 1,
+          "hours": 108,
+          "credits": 3.0
+        },
+        {
+          "name": "История России",
+          "category": "Гуманитарные и общие",
+          "semester": 1,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Инструменты разработки ПО",
+          "category": "ИТ и программирование",
+          "semester": 1,
+          "hours": 108,
+          "credits": 3.0
+        },
+        {
+          "name": "Основы программирования (C/Python)",
+          "category": "ИТ и программирование",
+          "semester": 1,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Физика (механика)",
+          "category": "Инженерные и естественно-научные",
+          "semester": 1,
+          "hours": 108,
+          "credits": 3.0
+        },
+        {
+          "name": "Линейная алгебра и аналитическая геометрия",
+          "category": "Математические",
+          "semester": 1,
+          "hours": 180,
+          "credits": 5.0
+        },
+        {
+          "name": "Математический анализ (семестр 1)",
+          "category": "Математические",
+          "semester": 1,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Иностранный язык (профессиональный курс)",
+          "category": "Гуманитарные и общие",
+          "semester": 2,
+          "hours": 108,
+          "credits": 3.0
+        },
+        {
+          "name": "Физическая культура и спорт",
+          "category": "Гуманитарные и общие",
+          "semester": 2,
+          "hours": 72,
+          "credits": 2.0
+        },
+        {
+          "name": "Алгоритмы и структуры данных (часть 1)",
+          "category": "ИТ и программирование",
+          "semester": 2,
+          "hours": 180,
+          "credits": 5.0
+        },
+        {
+          "name": "Объектно-ориентированное программирование",
+          "category": "ИТ и программирование",
+          "semester": 2,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Физика (электричество и магнетизм)",
+          "category": "Инженерные и естественно-научные",
+          "semester": 2,
+          "hours": 108,
+          "credits": 3.0
+        },
+        {
+          "name": "Дискретная математика",
+          "category": "Математические",
+          "semester": 2,
+          "hours": 180,
+          "credits": 5.0
+        },
+        {
+          "name": "Математический анализ (семестр 2)",
+          "category": "Математические",
+          "semester": 2,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Философия",
+          "category": "Гуманитарные и общие",
+          "semester": 3,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Алгоритмы и структуры данных (часть 2)",
+          "category": "ИТ и программирование",
+          "semester": 3,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Операционные системы",
+          "category": "ИТ и программирование",
+          "semester": 3,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Основы электротехники и электроники",
+          "category": "Инженерные и естественно-научные",
+          "semester": 3,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Дифференциальные уравнения",
+          "category": "Математические",
+          "semester": 3,
+          "hours": 180,
+          "credits": 5.0
+        },
+        {
+          "name": "Теория вероятностей",
+          "category": "Математические",
+          "semester": 3,
+          "hours": 180,
+          "credits": 5.0
+        },
+        {
+          "name": "Иностранный язык для делового общения",
+          "category": "Гуманитарные и общие",
+          "semester": 4,
+          "hours": 72,
+          "credits": 2.0
+        },
+        {
+          "name": "Базы данных",
+          "category": "ИТ и программирование",
+          "semester": 4,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Компьютерная графика",
+          "category": "ИТ и программирование",
+          "semester": 4,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Функциональное программирование",
+          "category": "ИТ и программирование",
+          "semester": 4,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Цифровая схемотехника",
+          "category": "Инженерные и естественно-научные",
+          "semester": 4,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Математическая статистика",
+          "category": "Математические",
+          "semester": 4,
+          "hours": 108,
+          "credits": 3.0
+        },
+        {
+          "name": "Численные методы",
+          "category": "Математические",
+          "semester": 4,
+          "hours": 108,
+          "credits": 3.0
+        },
+        {
+          "name": "Введение в программную инженерию",
+          "category": "Профильные (специальные)",
+          "semester": 4,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Русский язык и культура научной речи",
+          "category": "Гуманитарные и общие",
+          "semester": 5,
+          "hours": 72,
+          "credits": 2.0
+        },
+        {
+          "name": "Веб-разработка (Frontend и TypeScript)",
+          "category": "ИТ и программирование",
+          "semester": 5,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Компьютерные сети",
+          "category": "ИТ и программирование",
+          "semester": 5,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Архитектура аппаратных платформ",
+          "category": "Инженерные и естественно-научные",
+          "semester": 5,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Математическая логика",
+          "category": "Математические",
+          "semester": 5,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Проектирование ПО",
+          "category": "Профильные (специальные)",
+          "semester": 5,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Экономика предприятия",
+          "category": "Экономические и управленческие",
+          "semester": 5,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Социология и инженерная этика",
+          "category": "Гуманитарные и общие",
+          "semester": 6,
+          "hours": 72,
+          "credits": 2.0
+        },
+        {
+          "name": "Информационная безопасность приложений",
+          "category": "ИТ и программирование",
+          "semester": 6,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Машинное обучение в программных продуктах",
+          "category": "ИТ и программирование",
+          "semester": 6,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Разработка серверных приложений",
+          "category": "ИТ и программирование",
+          "semester": 6,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Архитектура программных систем",
+          "category": "Профильные (специальные)",
+          "semester": 6,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Тестирование программного обеспечения",
+          "category": "Профильные (специальные)",
+          "semester": 6,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Учебная практика (компонент плана)",
+          "category": "Профильные (специальные)",
+          "semester": 6,
+          "hours": 72,
+          "credits": 2.0
+        },
+        {
+          "name": "Правоведение",
+          "category": "Экономические и управленческие",
+          "semester": 6,
+          "hours": 72,
+          "credits": 2.0
+        },
+        {
+          "name": "Безопасность жизнедеятельности",
+          "category": "Гуманитарные и общие",
+          "semester": 7,
+          "hours": 72,
+          "credits": 2.0
+        },
+        {
+          "name": "Облачные технологии и контейнеризация",
+          "category": "ИТ и программирование",
+          "semester": 7,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Распределённые вычисления и микросервисы",
+          "category": "ИТ и программирование",
+          "semester": 7,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "DevOps и автоматизация поставки",
+          "category": "Профильные (специальные)",
+          "semester": 7,
+          "hours": 180,
+          "credits": 5.0
+        },
+        {
+          "name": "Научно-исследовательская работа (компонент плана)",
+          "category": "Профильные (специальные)",
+          "semester": 7,
+          "hours": 72,
+          "credits": 2.0
+        },
+        {
+          "name": "Управление требованиями и качеством ПО",
+          "category": "Профильные (специальные)",
+          "semester": 7,
+          "hours": 180,
+          "credits": 5.0
+        },
+        {
+          "name": "Управление проектами",
+          "category": "Экономические и управленческие",
+          "semester": 7,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Высоконагруженные программные системы",
+          "category": "ИТ и программирование",
+          "semester": 8,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Подготовка и защита ВКР (компонент плана)",
+          "category": "Профильные (специальные)",
+          "semester": 8,
+          "hours": 324,
+          "credits": 9.0
+        },
+        {
+          "name": "Проектный практикум по разработке ПО",
+          "category": "Профильные (специальные)",
+          "semester": 8,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Производственная практика (компонент плана)",
+          "category": "Профильные (специальные)",
+          "semester": 8,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Рефакторинг и сопровождение ПО",
+          "category": "Профильные (специальные)",
+          "semester": 8,
+          "hours": 108,
+          "credits": 3.0
+        },
+        {
+          "name": "Инженерный менеджмент",
+          "category": "Экономические и управленческие",
+          "semester": 8,
+          "hours": 72,
+          "credits": 2.0
+        }
+      ],
+      "disciplines_count": 56,
+      "score_stats": {
+        "years_count": 4,
+        "mean": 286.0,
+        "variance": 32.67,
+        "std_dev": 5.72,
+        "ci_95_low": 276.91,
+        "ci_95_high": 295.09
+      },
+      "category_shares_by_credits": {
+        "Математические": 17.5,
+        "ИТ и программирование": 37.5,
+        "Инженерные и естественно-научные": 7.5,
+        "Профильные (специальные)": 22.5,
+        "Экономические и управленческие": 5.0,
+        "Гуманитарные и общие": 10.0
+      }
+    },
+    {
+      "id": 104,
+      "faculty_id": 1,
+      "faculty_code": "ИУ",
+      "faculty_name": "Информатика и системы управления",
+      "department_id": 4,
+      "department_code": "ИУ9",
+      "department_name": "Кафедра ИУ9",
+      "direction_code": "01.03.02",
+      "name": "Прикладная математика и информатика",
+      "degree_level": "Бакалавриат",
+      "duration_years": 4.0,
+      "tuition_fee_per_year": 415000,
+      "tuition_reference_year": 2025,
+      "entrance_exams": "Русский язык; профильная математика; информатика",
+      "admission_stats": [
+        {
+          "year": 2022,
+          "budget_places": 50,
+          "paid_places": 20,
+          "passing_score": 272
+        },
+        {
+          "year": 2023,
+          "budget_places": 60,
+          "paid_places": 25,
+          "passing_score": 277
+        },
+        {
+          "year": 2024,
+          "budget_places": 60,
+          "paid_places": 25,
+          "passing_score": 281
+        },
+        {
+          "year": 2025,
+          "budget_places": 65,
+          "paid_places": 30,
+          "passing_score": 285
+        }
+      ],
+      "average_passing_score": 278.75,
+      "years_counted": 4,
+      "average_period_start": 2022,
+      "average_period_end": 2025,
+      "curriculum_items_count": 56,
+      "total_credits": 240.0,
+      "categories": [
+        {
+          "category": "Математические",
+          "credits": 78.0,
+          "share_pct": 32.5,
+          "items_count": 15
+        },
+        {
+          "category": "ИТ и программирование",
+          "credits": 66.0,
+          "share_pct": 27.5,
+          "items_count": 14
+        },
+        {
+          "category": "Инженерные и естественно-научные",
+          "credits": 18.0,
+          "share_pct": 7.5,
+          "items_count": 5
+        },
+        {
+          "category": "Профильные (специальные)",
+          "credits": 42.0,
+          "share_pct": 17.5,
+          "items_count": 9
+        },
+        {
+          "category": "Экономические и управленческие",
+          "credits": 12.0,
+          "share_pct": 5.0,
+          "items_count": 4
+        },
+        {
+          "category": "Гуманитарные и общие",
+          "credits": 24.0,
+          "share_pct": 10.0,
+          "items_count": 9
+        }
+      ],
+      "disciplines": [
+        {
+          "name": "Иностранный язык (базовый курс)",
+          "category": "Гуманитарные и общие",
+          "semester": 1,
+          "hours": 108,
+          "credits": 3.0
+        },
+        {
+          "name": "История России",
+          "category": "Гуманитарные и общие",
+          "semester": 1,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Основы программирования",
+          "category": "ИТ и программирование",
+          "semester": 1,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Физика (механика)",
+          "category": "Инженерные и естественно-научные",
+          "semester": 1,
+          "hours": 108,
+          "credits": 3.0
+        },
+        {
+          "name": "Линейная алгебра и аналитическая геометрия",
+          "category": "Математические",
+          "semester": 1,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Математический анализ (семестр 1)",
+          "category": "Математические",
+          "semester": 1,
+          "hours": 288,
+          "credits": 8.0
+        },
+        {
+          "name": "Иностранный язык (профессиональный курс)",
+          "category": "Гуманитарные и общие",
+          "semester": 2,
+          "hours": 108,
+          "credits": 3.0
+        },
+        {
+          "name": "Физическая культура и спорт",
+          "category": "Гуманитарные и общие",
+          "semester": 2,
+          "hours": 72,
+          "credits": 2.0
+        },
+        {
+          "name": "Алгоритмы и структуры данных (часть 1)",
+          "category": "ИТ и программирование",
+          "semester": 2,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Объектно-ориентированное программирование",
+          "category": "ИТ и программирование",
+          "semester": 2,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Физика (электричество и магнетизм)",
+          "category": "Инженерные и естественно-научные",
+          "semester": 2,
+          "hours": 108,
+          "credits": 3.0
+        },
+        {
+          "name": "Дискретная математика",
+          "category": "Математические",
+          "semester": 2,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Математический анализ (семестр 2)",
+          "category": "Математические",
+          "semester": 2,
+          "hours": 288,
+          "credits": 8.0
+        },
+        {
+          "name": "Философия",
+          "category": "Гуманитарные и общие",
+          "semester": 3,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Алгоритмы и структуры данных (часть 2)",
+          "category": "ИТ и программирование",
+          "semester": 3,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Функциональное программирование",
+          "category": "ИТ и программирование",
+          "semester": 3,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Физика (волны и оптика)",
+          "category": "Инженерные и естественно-научные",
+          "semester": 3,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Алгебра и теория чисел",
+          "category": "Математические",
+          "semester": 3,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Дифференциальные уравнения",
+          "category": "Математические",
+          "semester": 3,
+          "hours": 180,
+          "credits": 5.0
+        },
+        {
+          "name": "Теория вероятностей",
+          "category": "Математические",
+          "semester": 3,
+          "hours": 180,
+          "credits": 5.0
+        },
+        {
+          "name": "Иностранный язык для делового общения",
+          "category": "Гуманитарные и общие",
+          "semester": 4,
+          "hours": 72,
+          "credits": 2.0
+        },
+        {
+          "name": "Базы данных",
+          "category": "ИТ и программирование",
+          "semester": 4,
+          "hours": 180,
+          "credits": 5.0
+        },
+        {
+          "name": "Операционные системы",
+          "category": "ИТ и программирование",
+          "semester": 4,
+          "hours": 180,
+          "credits": 5.0
+        },
+        {
+          "name": "Электротехника и цифровые основы ЭВМ",
+          "category": "Инженерные и естественно-научные",
+          "semester": 4,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Математическая логика",
+          "category": "Математические",
+          "semester": 4,
+          "hours": 180,
+          "credits": 5.0
+        },
+        {
+          "name": "Математическая статистика",
+          "category": "Математические",
+          "semester": 4,
+          "hours": 180,
+          "credits": 5.0
+        },
+        {
+          "name": "Теория функций комплексного переменного",
+          "category": "Математические",
+          "semester": 4,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Русский язык и культура научной речи",
+          "category": "Гуманитарные и общие",
+          "semester": 5,
+          "hours": 72,
+          "credits": 2.0
+        },
+        {
+          "name": "Компьютерные сети",
+          "category": "ИТ и программирование",
+          "semester": 5,
+          "hours": 180,
+          "credits": 5.0
+        },
+        {
+          "name": "Параллельное программирование",
+          "category": "ИТ и программирование",
+          "semester": 5,
+          "hours": 180,
+          "credits": 5.0
+        },
+        {
+          "name": "Теория сигналов",
+          "category": "Инженерные и естественно-научные",
+          "semester": 5,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Функциональный анализ",
+          "category": "Математические",
+          "semester": 5,
+          "hours": 180,
+          "credits": 5.0
+        },
+        {
+          "name": "Численные методы",
+          "category": "Математические",
+          "semester": 5,
+          "hours": 180,
+          "credits": 5.0
+        },
+        {
+          "name": "Экономика предприятия",
+          "category": "Экономические и управленческие",
+          "semester": 5,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Социология и инженерная этика",
+          "category": "Гуманитарные и общие",
+          "semester": 6,
+          "hours": 72,
+          "credits": 2.0
+        },
+        {
+          "name": "Информационная безопасность",
+          "category": "ИТ и программирование",
+          "semester": 6,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Машинное обучение",
+          "category": "ИТ и программирование",
+          "semester": 6,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Методы оптимизации",
+          "category": "Математические",
+          "semester": 6,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Теория графов",
+          "category": "Математические",
+          "semester": 6,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Теория алгоритмов",
+          "category": "Профильные (специальные)",
+          "semester": 6,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Учебная практика (компонент плана)",
+          "category": "Профильные (специальные)",
+          "semester": 6,
+          "hours": 72,
+          "credits": 2.0
+        },
+        {
+          "name": "Правоведение",
+          "category": "Экономические и управленческие",
+          "semester": 6,
+          "hours": 72,
+          "credits": 2.0
+        },
+        {
+          "name": "Безопасность жизнедеятельности",
+          "category": "Гуманитарные и общие",
+          "semester": 7,
+          "hours": 72,
+          "credits": 2.0
+        },
+        {
+          "name": "Анализ данных",
+          "category": "ИТ и программирование",
+          "semester": 7,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Распределённые вычисления",
+          "category": "ИТ и программирование",
+          "semester": 7,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Исследование операций",
+          "category": "Математические",
+          "semester": 7,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Методы трансляции и компиляторы",
+          "category": "Профильные (специальные)",
+          "semester": 7,
+          "hours": 180,
+          "credits": 5.0
+        },
+        {
+          "name": "Научно-исследовательская работа (компонент плана)",
+          "category": "Профильные (специальные)",
+          "semester": 7,
+          "hours": 72,
+          "credits": 2.0
+        },
+        {
+          "name": "Формальные языки и грамматики",
+          "category": "Профильные (специальные)",
+          "semester": 7,
+          "hours": 180,
+          "credits": 5.0
+        },
+        {
+          "name": "Управление проектами",
+          "category": "Экономические и управленческие",
+          "semester": 7,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Верификация программных систем",
+          "category": "ИТ и программирование",
+          "semester": 8,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Криптографические методы защиты информации",
+          "category": "Профильные (специальные)",
+          "semester": 8,
+          "hours": 108,
+          "credits": 3.0
+        },
+        {
+          "name": "Математическая кибернетика",
+          "category": "Профильные (специальные)",
+          "semester": 8,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Подготовка и защита ВКР (компонент плана)",
+          "category": "Профильные (специальные)",
+          "semester": 8,
+          "hours": 324,
+          "credits": 9.0
+        },
+        {
+          "name": "Производственная практика (компонент плана)",
+          "category": "Профильные (специальные)",
+          "semester": 8,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Инженерный менеджмент",
+          "category": "Экономические и управленческие",
+          "semester": 8,
+          "hours": 72,
+          "credits": 2.0
+        }
+      ],
+      "disciplines_count": 56,
+      "score_stats": {
+        "years_count": 4,
+        "mean": 278.75,
+        "variance": 30.92,
+        "std_dev": 5.56,
+        "ci_95_low": 269.9,
+        "ci_95_high": 287.6
+      },
+      "category_shares_by_credits": {
+        "Математические": 32.5,
+        "ИТ и программирование": 27.5,
+        "Инженерные и естественно-научные": 7.5,
+        "Профильные (специальные)": 17.5,
+        "Экономические и управленческие": 5.0,
+        "Гуманитарные и общие": 10.0
+      }
+    },
+    {
+      "id": 105,
+      "faculty_id": 2,
+      "faculty_code": "ФН",
+      "faculty_name": "Фундаментальные науки",
+      "department_id": 5,
+      "department_code": "ФН11",
+      "department_name": "Кафедра ФН11",
+      "direction_code": "02.03.01",
+      "name": "Математика и компьютерные науки",
+      "degree_level": "Бакалавриат",
+      "duration_years": 4.0,
+      "tuition_fee_per_year": 395000,
+      "tuition_reference_year": 2025,
+      "entrance_exams": "Русский язык; профильная математика; информатика",
+      "admission_stats": [
+        {
+          "year": 2022,
+          "budget_places": 45,
+          "paid_places": 20,
+          "passing_score": 254
+        },
+        {
+          "year": 2023,
+          "budget_places": 50,
+          "paid_places": 25,
+          "passing_score": 260
+        },
+        {
+          "year": 2024,
+          "budget_places": 50,
+          "paid_places": 25,
+          "passing_score": 265
+        },
+        {
+          "year": 2025,
+          "budget_places": 55,
+          "paid_places": 30,
+          "passing_score": 269
+        }
+      ],
+      "average_passing_score": 262.0,
+      "years_counted": 4,
+      "average_period_start": 2022,
+      "average_period_end": 2025,
+      "curriculum_items_count": 52,
+      "total_credits": 240.0,
+      "categories": [
+        {
+          "category": "Математические",
+          "credits": 96.0,
+          "share_pct": 40.0,
+          "items_count": 17
+        },
+        {
+          "category": "ИТ и программирование",
+          "credits": 42.0,
+          "share_pct": 17.5,
+          "items_count": 8
+        },
+        {
+          "category": "Инженерные и естественно-научные",
+          "credits": 30.0,
+          "share_pct": 12.5,
+          "items_count": 6
+        },
+        {
+          "category": "Профильные (специальные)",
+          "credits": 36.0,
+          "share_pct": 15.0,
+          "items_count": 8
+        },
+        {
+          "category": "Экономические и управленческие",
+          "credits": 12.0,
+          "share_pct": 5.0,
+          "items_count": 4
+        },
+        {
+          "category": "Гуманитарные и общие",
+          "credits": 24.0,
+          "share_pct": 10.0,
+          "items_count": 9
+        }
+      ],
+      "disciplines": [
+        {
+          "name": "Иностранный язык (базовый курс)",
+          "category": "Гуманитарные и общие",
+          "semester": 1,
+          "hours": 108,
+          "credits": 3.0
+        },
+        {
+          "name": "История России",
+          "category": "Гуманитарные и общие",
+          "semester": 1,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Основы программирования",
+          "category": "ИТ и программирование",
+          "semester": 1,
+          "hours": 180,
+          "credits": 5.0
+        },
+        {
+          "name": "Физика (механика)",
+          "category": "Инженерные и естественно-научные",
+          "semester": 1,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Линейная алгебра и аналитическая геометрия",
+          "category": "Математические",
+          "semester": 1,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Математический анализ (семестр 1)",
+          "category": "Математические",
+          "semester": 1,
+          "hours": 288,
+          "credits": 8.0
+        },
+        {
+          "name": "Иностранный язык (профессиональный курс)",
+          "category": "Гуманитарные и общие",
+          "semester": 2,
+          "hours": 108,
+          "credits": 3.0
+        },
+        {
+          "name": "Физическая культура и спорт",
+          "category": "Гуманитарные и общие",
+          "semester": 2,
+          "hours": 72,
+          "credits": 2.0
+        },
+        {
+          "name": "Алгоритмы и структуры данных",
+          "category": "ИТ и программирование",
+          "semester": 2,
+          "hours": 180,
+          "credits": 5.0
+        },
+        {
+          "name": "Физика (электричество и магнетизм)",
+          "category": "Инженерные и естественно-научные",
+          "semester": 2,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Высшая алгебра",
+          "category": "Математические",
+          "semester": 2,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Дискретная математика",
+          "category": "Математические",
+          "semester": 2,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Математический анализ (семестр 2)",
+          "category": "Математические",
+          "semester": 2,
+          "hours": 288,
+          "credits": 8.0
+        },
+        {
+          "name": "Философия",
+          "category": "Гуманитарные и общие",
+          "semester": 3,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Объектно-ориентированное программирование",
+          "category": "ИТ и программирование",
+          "semester": 3,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Теоретическая механика",
+          "category": "Инженерные и естественно-научные",
+          "semester": 3,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Дифференциальные уравнения (часть 1)",
+          "category": "Математические",
+          "semester": 3,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Многомерный математический анализ",
+          "category": "Математические",
+          "semester": 3,
+          "hours": 180,
+          "credits": 5.0
+        },
+        {
+          "name": "Теория вероятностей",
+          "category": "Математические",
+          "semester": 3,
+          "hours": 180,
+          "credits": 5.0
+        },
+        {
+          "name": "Иностранный язык для делового общения",
+          "category": "Гуманитарные и общие",
+          "semester": 4,
+          "hours": 72,
+          "credits": 2.0
+        },
+        {
+          "name": "Базы данных",
+          "category": "ИТ и программирование",
+          "semester": 4,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Физика (оптика и атомная физика)",
+          "category": "Инженерные и естественно-научные",
+          "semester": 4,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Дифференциальные уравнения (часть 2)",
+          "category": "Математические",
+          "semester": 4,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Математическая статистика",
+          "category": "Математические",
+          "semester": 4,
+          "hours": 180,
+          "credits": 5.0
+        },
+        {
+          "name": "Теория функций комплексного переменного",
+          "category": "Математические",
+          "semester": 4,
+          "hours": 180,
+          "credits": 5.0
+        },
+        {
+          "name": "Русский язык и культура научной речи",
+          "category": "Гуманитарные и общие",
+          "semester": 5,
+          "hours": 72,
+          "credits": 2.0
+        },
+        {
+          "name": "Операционные системы",
+          "category": "ИТ и программирование",
+          "semester": 5,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Механика сплошных сред",
+          "category": "Инженерные и естественно-научные",
+          "semester": 5,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Уравнения математической физики",
+          "category": "Математические",
+          "semester": 5,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Функциональный анализ",
+          "category": "Математические",
+          "semester": 5,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Экономика предприятия",
+          "category": "Экономические и управленческие",
+          "semester": 5,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Социология и инженерная этика",
+          "category": "Гуманитарные и общие",
+          "semester": 6,
+          "hours": 72,
+          "credits": 2.0
+        },
+        {
+          "name": "Параллельное программирование для вычислений",
+          "category": "ИТ и программирование",
+          "semester": 6,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Теория физических полей",
+          "category": "Инженерные и естественно-научные",
+          "semester": 6,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Методы оптимизации",
+          "category": "Математические",
+          "semester": 6,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Численные методы (часть 1)",
+          "category": "Математические",
+          "semester": 6,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Математическое моделирование (основы)",
+          "category": "Профильные (специальные)",
+          "semester": 6,
+          "hours": 72,
+          "credits": 2.0
+        },
+        {
+          "name": "Учебная практика (компонент плана)",
+          "category": "Профильные (специальные)",
+          "semester": 6,
+          "hours": 72,
+          "credits": 2.0
+        },
+        {
+          "name": "Правоведение",
+          "category": "Экономические и управленческие",
+          "semester": 6,
+          "hours": 72,
+          "credits": 2.0
+        },
+        {
+          "name": "Безопасность жизнедеятельности",
+          "category": "Гуманитарные и общие",
+          "semester": 7,
+          "hours": 72,
+          "credits": 2.0
+        },
+        {
+          "name": "Машинное обучение и анализ данных",
+          "category": "ИТ и программирование",
+          "semester": 7,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Вычислительная математика",
+          "category": "Математические",
+          "semester": 7,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Численные методы (часть 2)",
+          "category": "Математические",
+          "semester": 7,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Математическое моделирование сложных систем",
+          "category": "Профильные (специальные)",
+          "semester": 7,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Научно-исследовательская работа (компонент плана)",
+          "category": "Профильные (специальные)",
+          "semester": 7,
+          "hours": 72,
+          "credits": 2.0
+        },
+        {
+          "name": "Управление проектами",
+          "category": "Экономические и управленческие",
+          "semester": 7,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Научные вычисления и визуализация",
+          "category": "ИТ и программирование",
+          "semester": 8,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Вычислительная геометрия",
+          "category": "Профильные (специальные)",
+          "semester": 8,
+          "hours": 180,
+          "credits": 5.0
+        },
+        {
+          "name": "Обработка изображений и сигналов",
+          "category": "Профильные (специальные)",
+          "semester": 8,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Подготовка и защита ВКР (компонент плана)",
+          "category": "Профильные (специальные)",
+          "semester": 8,
+          "hours": 324,
+          "credits": 9.0
+        },
+        {
+          "name": "Производственная практика (компонент плана)",
+          "category": "Профильные (специальные)",
+          "semester": 8,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Инженерный менеджмент",
+          "category": "Экономические и управленческие",
+          "semester": 8,
+          "hours": 72,
+          "credits": 2.0
+        }
+      ],
+      "disciplines_count": 52,
+      "score_stats": {
+        "years_count": 4,
+        "mean": 262.0,
+        "variance": 42.0,
+        "std_dev": 6.48,
+        "ci_95_low": 251.69,
+        "ci_95_high": 272.31
+      },
+      "category_shares_by_credits": {
+        "Математические": 40.0,
+        "ИТ и программирование": 17.5,
+        "Инженерные и естественно-научные": 12.5,
+        "Профильные (специальные)": 15.0,
+        "Экономические и управленческие": 5.0,
+        "Гуманитарные и общие": 10.0
+      }
+    },
+    {
+      "id": 106,
+      "faculty_id": 3,
+      "faculty_code": "ИБМ",
+      "faculty_name": "Инженерный бизнес и менеджмент",
+      "department_id": 6,
+      "department_code": "ИБМ3",
+      "department_name": "Кафедра ИБМ3",
+      "direction_code": "38.03.05",
+      "name": "Бизнес-информатика",
+      "degree_level": "Бакалавриат",
+      "duration_years": 4.0,
+      "tuition_fee_per_year": 390000,
+      "tuition_reference_year": 2025,
+      "entrance_exams": "Русский язык; профильная математика; информатика",
+      "admission_stats": [
+        {
+          "year": 2022,
+          "budget_places": 25,
+          "paid_places": 45,
+          "passing_score": 258
+        },
+        {
+          "year": 2023,
+          "budget_places": 30,
+          "paid_places": 45,
+          "passing_score": 264
+        },
+        {
+          "year": 2024,
+          "budget_places": 30,
+          "paid_places": 50,
+          "passing_score": 270
+        },
+        {
+          "year": 2025,
+          "budget_places": 35,
+          "paid_places": 55,
+          "passing_score": 274
+        }
+      ],
+      "average_passing_score": 266.5,
+      "years_counted": 4,
+      "average_period_start": 2022,
+      "average_period_end": 2025,
+      "curriculum_items_count": 56,
+      "total_credits": 240.0,
+      "categories": [
+        {
+          "category": "Математические",
+          "credits": 30.0,
+          "share_pct": 12.5,
+          "items_count": 8
+        },
+        {
+          "category": "ИТ и программирование",
+          "credits": 42.0,
+          "share_pct": 17.5,
+          "items_count": 7
+        },
+        {
+          "category": "Инженерные и естественно-научные",
+          "credits": 12.0,
+          "share_pct": 5.0,
+          "items_count": 4
+        },
+        {
+          "category": "Профильные (специальные)",
+          "credits": 60.0,
+          "share_pct": 25.0,
+          "items_count": 12
+        },
+        {
+          "category": "Экономические и управленческие",
+          "credits": 72.0,
+          "share_pct": 30.0,
+          "items_count": 16
+        },
+        {
+          "category": "Гуманитарные и общие",
+          "credits": 24.0,
+          "share_pct": 10.0,
+          "items_count": 9
+        }
+      ],
+      "disciplines": [
+        {
+          "name": "Иностранный язык (базовый курс)",
+          "category": "Гуманитарные и общие",
+          "semester": 1,
+          "hours": 108,
+          "credits": 3.0
+        },
+        {
+          "name": "История России",
+          "category": "Гуманитарные и общие",
+          "semester": 1,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Основы программирования на Python",
+          "category": "ИТ и программирование",
+          "semester": 1,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Физика (естественно-научная картина мира)",
+          "category": "Инженерные и естественно-научные",
+          "semester": 1,
+          "hours": 108,
+          "credits": 3.0
+        },
+        {
+          "name": "Линейная алгебра",
+          "category": "Математические",
+          "semester": 1,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Математический анализ (семестр 1)",
+          "category": "Математические",
+          "semester": 1,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Микроэкономика",
+          "category": "Экономические и управленческие",
+          "semester": 1,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Иностранный язык (профессиональный курс)",
+          "category": "Гуманитарные и общие",
+          "semester": 2,
+          "hours": 108,
+          "credits": 3.0
+        },
+        {
+          "name": "Физическая культура и спорт",
+          "category": "Гуманитарные и общие",
+          "semester": 2,
+          "hours": 72,
+          "credits": 2.0
+        },
+        {
+          "name": "Алгоритмы и структуры данных",
+          "category": "ИТ и программирование",
+          "semester": 2,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Экология и промышленная безопасность",
+          "category": "Инженерные и естественно-научные",
+          "semester": 2,
+          "hours": 108,
+          "credits": 3.0
+        },
+        {
+          "name": "Дискретная математика",
+          "category": "Математические",
+          "semester": 2,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Математический анализ (семестр 2)",
+          "category": "Математические",
+          "semester": 2,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Макроэкономика",
+          "category": "Экономические и управленческие",
+          "semester": 2,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Основы менеджмента",
+          "category": "Экономические и управленческие",
+          "semester": 2,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Философия",
+          "category": "Гуманитарные и общие",
+          "semester": 3,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Базы данных и SQL",
+          "category": "ИТ и программирование",
+          "semester": 3,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Инженерная инфраструктура предприятий",
+          "category": "Инженерные и естественно-научные",
+          "semester": 3,
+          "hours": 108,
+          "credits": 3.0
+        },
+        {
+          "name": "Математическая статистика",
+          "category": "Математические",
+          "semester": 3,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Теория вероятностей",
+          "category": "Математические",
+          "semester": 3,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Бухгалтерский учёт и отчётность",
+          "category": "Экономические и управленческие",
+          "semester": 3,
+          "hours": 180,
+          "credits": 5.0
+        },
+        {
+          "name": "Маркетинг цифровых продуктов",
+          "category": "Экономические и управленческие",
+          "semester": 3,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Иностранный язык для делового общения",
+          "category": "Гуманитарные и общие",
+          "semester": 4,
+          "hours": 72,
+          "credits": 2.0
+        },
+        {
+          "name": "Веб-технологии и интерфейсы",
+          "category": "ИТ и программирование",
+          "semester": 4,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Метрология и управление качеством",
+          "category": "Инженерные и естественно-научные",
+          "semester": 4,
+          "hours": 108,
+          "credits": 3.0
+        },
+        {
+          "name": "Исследование операций",
+          "category": "Математические",
+          "semester": 4,
+          "hours": 108,
+          "credits": 3.0
+        },
+        {
+          "name": "Методы оптимизации в экономике",
+          "category": "Математические",
+          "semester": 4,
+          "hours": 108,
+          "credits": 3.0
+        },
+        {
+          "name": "Корпоративные финансы",
+          "category": "Экономические и управленческие",
+          "semester": 4,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Правовое регулирование бизнеса и ИТ",
+          "category": "Экономические и управленческие",
+          "semester": 4,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Эконометрика",
+          "category": "Экономические и управленческие",
+          "semester": 4,
+          "hours": 180,
+          "credits": 5.0
+        },
+        {
+          "name": "Русский язык и культура научной речи",
+          "category": "Гуманитарные и общие",
+          "semester": 5,
+          "hours": 72,
+          "credits": 2.0
+        },
+        {
+          "name": "Анализ данных и BI-инструменты",
+          "category": "ИТ и программирование",
+          "semester": 5,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Архитектура предприятия",
+          "category": "Профильные (специальные)",
+          "semester": 5,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Информационные системы предприятия (ERP)",
+          "category": "Профильные (специальные)",
+          "semester": 5,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Логистика и цепи поставок",
+          "category": "Экономические и управленческие",
+          "semester": 5,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Моделирование бизнес-процессов",
+          "category": "Экономические и управленческие",
+          "semester": 5,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Управление проектами",
+          "category": "Экономические и управленческие",
+          "semester": 5,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Социология и инженерная этика",
+          "category": "Гуманитарные и общие",
+          "semester": 6,
+          "hours": 72,
+          "credits": 2.0
+        },
+        {
+          "name": "Информационная безопасность бизнеса",
+          "category": "ИТ и программирование",
+          "semester": 6,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Реинжиниринг бизнес-процессов",
+          "category": "Профильные (специальные)",
+          "semester": 6,
+          "hours": 180,
+          "credits": 5.0
+        },
+        {
+          "name": "Управление ИТ-сервисами (ITSM)",
+          "category": "Профильные (специальные)",
+          "semester": 6,
+          "hours": 180,
+          "credits": 5.0
+        },
+        {
+          "name": "Учебная практика (компонент плана)",
+          "category": "Профильные (специальные)",
+          "semester": 6,
+          "hours": 72,
+          "credits": 2.0
+        },
+        {
+          "name": "Инвестиционный анализ ИТ-проектов",
+          "category": "Экономические и управленческие",
+          "semester": 6,
+          "hours": 180,
+          "credits": 5.0
+        },
+        {
+          "name": "Организация производства и операции",
+          "category": "Экономические и управленческие",
+          "semester": 6,
+          "hours": 180,
+          "credits": 5.0
+        },
+        {
+          "name": "Безопасность жизнедеятельности",
+          "category": "Гуманитарные и общие",
+          "semester": 7,
+          "hours": 72,
+          "credits": 2.0
+        },
+        {
+          "name": "Машинное обучение для бизнес-аналитики",
+          "category": "ИТ и программирование",
+          "semester": 7,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Внедрение корпоративных информационных систем",
+          "category": "Профильные (специальные)",
+          "semester": 7,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Научно-исследовательская работа (компонент плана)",
+          "category": "Профильные (специальные)",
+          "semester": 7,
+          "hours": 72,
+          "credits": 2.0
+        },
+        {
+          "name": "Цифровая трансформация организации",
+          "category": "Профильные (специальные)",
+          "semester": 7,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Технологическое предпринимательство",
+          "category": "Экономические и управленческие",
+          "semester": 7,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Управление персоналом в ИТ",
+          "category": "Экономические и управленческие",
+          "semester": 7,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Аналитика эффективности бизнес-процессов",
+          "category": "Профильные (специальные)",
+          "semester": 8,
+          "hours": 180,
+          "credits": 5.0
+        },
+        {
+          "name": "Аудит информационных систем",
+          "category": "Профильные (специальные)",
+          "semester": 8,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Подготовка и защита ВКР (компонент плана)",
+          "category": "Профильные (специальные)",
+          "semester": 8,
+          "hours": 324,
+          "credits": 9.0
+        },
+        {
+          "name": "Производственная практика (компонент плана)",
+          "category": "Профильные (специальные)",
+          "semester": 8,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Стратегический менеджмент",
+          "category": "Экономические и управленческие",
+          "semester": 8,
+          "hours": 144,
+          "credits": 4.0
+        }
+      ],
+      "disciplines_count": 56,
+      "score_stats": {
+        "years_count": 4,
+        "mean": 266.5,
+        "variance": 49.0,
+        "std_dev": 7.0,
+        "ci_95_low": 255.36,
+        "ci_95_high": 277.64
+      },
+      "category_shares_by_credits": {
+        "Математические": 12.5,
+        "ИТ и программирование": 17.5,
+        "Инженерные и естественно-научные": 5.0,
+        "Профильные (специальные)": 25.0,
+        "Экономические и управленческие": 30.0,
+        "Гуманитарные и общие": 10.0
+      }
+    },
+    {
+      "id": 107,
+      "faculty_id": 1,
+      "faculty_code": "ИУ",
+      "faculty_name": "Информатика и системы управления",
+      "department_id": 1,
+      "department_code": "ИУ5",
+      "department_name": "Кафедра ИУ5",
+      "direction_code": "09.03.01",
+      "name": "Информационные системы и анализ данных",
+      "degree_level": "Бакалавриат",
+      "duration_years": 4.0,
+      "tuition_fee_per_year": 435000,
+      "tuition_reference_year": 2025,
+      "entrance_exams": "Русский язык; профильная математика; информатика",
+      "admission_stats": [
+        {
+          "year": 2022,
+          "budget_places": 35,
+          "paid_places": 20,
+          "passing_score": 270
+        },
+        {
+          "year": 2023,
+          "budget_places": 40,
+          "paid_places": 25,
+          "passing_score": 276
+        },
+        {
+          "year": 2024,
+          "budget_places": 45,
+          "paid_places": 30,
+          "passing_score": 283
+        },
+        {
+          "year": 2025,
+          "budget_places": 50,
+          "paid_places": 35,
+          "passing_score": 286
+        }
+      ],
+      "average_passing_score": 278.75,
+      "years_counted": 4,
+      "average_period_start": 2022,
+      "average_period_end": 2025,
+      "curriculum_items_count": 55,
+      "total_credits": 240.0,
+      "categories": [
+        {
+          "category": "Математические",
+          "credits": 54.0,
+          "share_pct": 22.5,
+          "items_count": 10
+        },
+        {
+          "category": "ИТ и программирование",
+          "credits": 78.0,
+          "share_pct": 32.5,
+          "items_count": 16
+        },
+        {
+          "category": "Инженерные и естественно-научные",
+          "credits": 24.0,
+          "share_pct": 10.0,
+          "items_count": 6
+        },
+        {
+          "category": "Профильные (специальные)",
+          "credits": 48.0,
+          "share_pct": 20.0,
+          "items_count": 10
+        },
+        {
+          "category": "Экономические и управленческие",
+          "credits": 12.0,
+          "share_pct": 5.0,
+          "items_count": 4
+        },
+        {
+          "category": "Гуманитарные и общие",
+          "credits": 24.0,
+          "share_pct": 10.0,
+          "items_count": 9
+        }
+      ],
+      "disciplines": [
+        {
+          "name": "Иностранный язык (базовый курс)",
+          "category": "Гуманитарные и общие",
+          "semester": 1,
+          "hours": 108,
+          "credits": 3.0
+        },
+        {
+          "name": "История России",
+          "category": "Гуманитарные и общие",
+          "semester": 1,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Основы программирования на Python",
+          "category": "ИТ и программирование",
+          "semester": 1,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Инженерная графика",
+          "category": "Инженерные и естественно-научные",
+          "semester": 1,
+          "hours": 108,
+          "credits": 3.0
+        },
+        {
+          "name": "Физика (механика)",
+          "category": "Инженерные и естественно-научные",
+          "semester": 1,
+          "hours": 108,
+          "credits": 3.0
+        },
+        {
+          "name": "Линейная алгебра и аналитическая геометрия",
+          "category": "Математические",
+          "semester": 1,
+          "hours": 180,
+          "credits": 5.0
+        },
+        {
+          "name": "Математический анализ (семестр 1)",
+          "category": "Математические",
+          "semester": 1,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Иностранный язык (профессиональный курс)",
+          "category": "Гуманитарные и общие",
+          "semester": 2,
+          "hours": 108,
+          "credits": 3.0
+        },
+        {
+          "name": "Физическая культура и спорт",
+          "category": "Гуманитарные и общие",
+          "semester": 2,
+          "hours": 72,
+          "credits": 2.0
+        },
+        {
+          "name": "Алгоритмы и структуры данных (часть 1)",
+          "category": "ИТ и программирование",
+          "semester": 2,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Объектно-ориентированное программирование",
+          "category": "ИТ и программирование",
+          "semester": 2,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Физика (электричество и магнетизм)",
+          "category": "Инженерные и естественно-научные",
+          "semester": 2,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Дискретная математика",
+          "category": "Математические",
+          "semester": 2,
+          "hours": 180,
+          "credits": 5.0
+        },
+        {
+          "name": "Математический анализ (семестр 2)",
+          "category": "Математические",
+          "semester": 2,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Философия",
+          "category": "Гуманитарные и общие",
+          "semester": 3,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Алгоритмы и структуры данных (часть 2)",
+          "category": "ИТ и программирование",
+          "semester": 3,
+          "hours": 180,
+          "credits": 5.0
+        },
+        {
+          "name": "Операционные системы",
+          "category": "ИТ и программирование",
+          "semester": 3,
+          "hours": 180,
+          "credits": 5.0
+        },
+        {
+          "name": "Электротехника",
+          "category": "Инженерные и естественно-научные",
+          "semester": 3,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Дифференциальные уравнения",
+          "category": "Математические",
+          "semester": 3,
+          "hours": 180,
+          "credits": 5.0
+        },
+        {
+          "name": "Теория вероятностей",
+          "category": "Математические",
+          "semester": 3,
+          "hours": 252,
+          "credits": 7.0
+        },
+        {
+          "name": "Иностранный язык для делового общения",
+          "category": "Гуманитарные и общие",
+          "semester": 4,
+          "hours": 72,
+          "credits": 2.0
+        },
+        {
+          "name": "Базы данных и SQL",
+          "category": "ИТ и программирование",
+          "semester": 4,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Веб-технологии и визуализация",
+          "category": "ИТ и программирование",
+          "semester": 4,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Инженерия данных (ETL-процессы)",
+          "category": "ИТ и программирование",
+          "semester": 4,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Электроника и цифровые устройства",
+          "category": "Инженерные и естественно-научные",
+          "semester": 4,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Математическая статистика",
+          "category": "Математические",
+          "semester": 4,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Численные методы",
+          "category": "Математические",
+          "semester": 4,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Русский язык и культура научной речи",
+          "category": "Гуманитарные и общие",
+          "semester": 5,
+          "hours": 72,
+          "credits": 2.0
+        },
+        {
+          "name": "Компьютерные сети",
+          "category": "ИТ и программирование",
+          "semester": 5,
+          "hours": 180,
+          "credits": 5.0
+        },
+        {
+          "name": "Хранилища данных (DWH)",
+          "category": "ИТ и программирование",
+          "semester": 5,
+          "hours": 180,
+          "credits": 5.0
+        },
+        {
+          "name": "Теория сигналов",
+          "category": "Инженерные и естественно-научные",
+          "semester": 5,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Методы оптимизации",
+          "category": "Математические",
+          "semester": 5,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Системный анализ",
+          "category": "Профильные (специальные)",
+          "semester": 5,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Экономика предприятия",
+          "category": "Экономические и управленческие",
+          "semester": 5,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Социология и инженерная этика",
+          "category": "Гуманитарные и общие",
+          "semester": 6,
+          "hours": 72,
+          "credits": 2.0
+        },
+        {
+          "name": "Анализ данных (Pandas, SciPy, statsmodels)",
+          "category": "ИТ и программирование",
+          "semester": 6,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Информационная безопасность данных",
+          "category": "ИТ и программирование",
+          "semester": 6,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Машинное обучение (часть 1)",
+          "category": "ИТ и программирование",
+          "semester": 6,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Многомерный статистический анализ",
+          "category": "Математические",
+          "semester": 6,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Проектирование информационных систем",
+          "category": "Профильные (специальные)",
+          "semester": 6,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Учебная практика (компонент плана)",
+          "category": "Профильные (специальные)",
+          "semester": 6,
+          "hours": 72,
+          "credits": 2.0
+        },
+        {
+          "name": "Правоведение",
+          "category": "Экономические и управленческие",
+          "semester": 6,
+          "hours": 72,
+          "credits": 2.0
+        },
+        {
+          "name": "Безопасность жизнедеятельности",
+          "category": "Гуманитарные и общие",
+          "semester": 7,
+          "hours": 72,
+          "credits": 2.0
+        },
+        {
+          "name": "Машинное обучение (часть 2)",
+          "category": "ИТ и программирование",
+          "semester": 7,
+          "hours": 180,
+          "credits": 5.0
+        },
+        {
+          "name": "Распределённые вычисления и Big Data",
+          "category": "ИТ и программирование",
+          "semester": 7,
+          "hours": 180,
+          "credits": 5.0
+        },
+        {
+          "name": "Интеграция информационных систем",
+          "category": "Профильные (специальные)",
+          "semester": 7,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Корпоративные аналитические платформы (BI)",
+          "category": "Профильные (специальные)",
+          "semester": 7,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Научно-исследовательская работа (компонент плана)",
+          "category": "Профильные (специальные)",
+          "semester": 7,
+          "hours": 72,
+          "credits": 2.0
+        },
+        {
+          "name": "Управление проектами",
+          "category": "Экономические и управленческие",
+          "semester": 7,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Облачные хранилища и потоковая аналитика",
+          "category": "ИТ и программирование",
+          "semester": 8,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Подготовка и защита ВКР (компонент плана)",
+          "category": "Профильные (специальные)",
+          "semester": 8,
+          "hours": 324,
+          "credits": 9.0
+        },
+        {
+          "name": "Прикладная дескриптивная аналитика",
+          "category": "Профильные (специальные)",
+          "semester": 8,
+          "hours": 108,
+          "credits": 3.0
+        },
+        {
+          "name": "Производственная практика (компонент плана)",
+          "category": "Профильные (специальные)",
+          "semester": 8,
+          "hours": 216,
+          "credits": 6.0
+        },
+        {
+          "name": "Управление качеством данных (Data Governance)",
+          "category": "Профильные (специальные)",
+          "semester": 8,
+          "hours": 144,
+          "credits": 4.0
+        },
+        {
+          "name": "Инженерный менеджмент",
+          "category": "Экономические и управленческие",
+          "semester": 8,
+          "hours": 72,
+          "credits": 2.0
+        }
+      ],
+      "disciplines_count": 55,
+      "score_stats": {
+        "years_count": 4,
+        "mean": 278.75,
+        "variance": 51.58,
+        "std_dev": 7.18,
+        "ci_95_low": 267.32,
+        "ci_95_high": 290.18
+      },
+      "category_shares_by_credits": {
+        "Математические": 22.5,
+        "ИТ и программирование": 32.5,
+        "Инженерные и естественно-научные": 10.0,
+        "Профильные (специальные)": 20.0,
+        "Экономические и управленческие": 5.0,
+        "Гуманитарные и общие": 10.0
+      }
+    }
+  ]
 }
