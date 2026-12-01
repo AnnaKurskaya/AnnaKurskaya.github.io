@@ -29,7 +29,7 @@ jobs:
       - name: Prepare static site
         run: |
           mkdir _site
-          cp index.html style.css .nojekyll _site/
+          cp index.html homescapes.html style.css .nojekyll _site/
           cp -R js data img _site/
           if [ -d diplom ]; then cp -R diplom _site/; fi
       - name: Setup Pages

@@ -3,53 +3,267 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#173f34">
-  <meta name="description" content="Учебная экспертная система выбора тактики Homescapes: объяснимые рекомендации, база знаний и прямой логический вывод.">
-  <title>Homescapes Expert — выбор стратегии Homescapes</title>
+  <meta name="theme-color" content="#0f172a">
+  <meta name="description" content="Портал проектов Анны Курской: экспертная система Homescapes Expert и дипломная платформа дескриптивного анализа программ МГТУ им. Н.Э. Баумана.">
+  <title>Проекты Анны Курской</title>
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="./style.css">
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f4f7fb;
+      --surface: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --line: #e2e8f0;
+      --green: #173f34;
+      --green-accent: #27795a;
+      --green-soft: #edf6f1;
+      --blue: #0b3d91;
+      --blue-accent: #2563eb;
+      --blue-soft: #eff6ff;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, Arial, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: radial-gradient(circle at top right, #e6eefc 0%, var(--bg) 45%, #eef4f1 100%);
+      color: var(--ink);
+      display: flex;
+      flex-direction: column;
+    }
+    main {
+      width: 100%;
+      max-width: 1040px;
+      margin: auto;
+      padding: 48px 24px 56px;
+    }
+    .hero {
+      margin-bottom: 36px;
+    }
+    .eyebrow {
+      margin: 0 0 10px;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(28px, 4vw, 42px);
+      line-height: 1.15;
+      letter-spacing: -0.025em;
+    }
+    .subtitle {
+      margin: 0;
+      font-size: 17px;
+      line-height: 1.55;
+      color: var(--muted);
+      max-width: 680px;
+    }
+    .widgets {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+    }
+    .widget {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      padding: 28px;
+      border-radius: 18px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      text-decoration: none;
+      color: inherit;
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+      overflow: hidden;
+    }
+    .widget::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 5px;
+      background: var(--card-accent);
+    }
+    .widget:hover,
+    .widget:focus-visible {
+      transform: translateY(-4px);
+      border-color: var(--card-accent);
+      box-shadow: 0 18px 40px rgba(15, 23, 42, 0.1);
+      outline: none;
+    }
+    .widget:focus-visible {
+      outline: 3px solid var(--card-accent);
+      outline-offset: 3px;
+    }
+    .widget--homescapes {
+      --card-accent: var(--green-accent);
+      --card-soft: var(--green-soft);
+      --card-dark: var(--green);
+    }
+    .widget--diplom {
+      --card-accent: var(--blue-accent);
+      --card-soft: var(--blue-soft);
+      --card-dark: var(--blue);
+    }
+    .widget-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    .widget-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: var(--card-dark);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      flex: 0 0 auto;
+    }
+    .brand-tiles {
+      display: grid;
+      grid-template-columns: repeat(2, 10px);
+      gap: 3px;
+    }
+    .brand-tiles i {
+      width: 10px;
+      height: 10px;
+      border-radius: 2.5px;
+      background: #f0f1d9;
+      display: block;
+    }
+    .brand-tiles i:nth-child(2),
+    .brand-tiles i:nth-child(3) {
+      background: #bba970;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      background: var(--card-soft);
+      color: var(--card-dark);
+    }
+    .widget h2 {
+      margin: 0 0 10px;
+      font-size: 24px;
+      line-height: 1.25;
+      letter-spacing: -0.015em;
+    }
+    .widget p {
+      margin: 0 0 22px;
+      font-size: 15px;
+      line-height: 1.6;
+      color: var(--muted);
+      flex: 1;
+    }
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 0 0 22px;
+      padding: 0;
+      list-style: none;
+    }
+    .tags li {
+      font-size: 12px;
+      font-weight: 500;
+      padding: 4px 10px;
+      border-radius: 6px;
+      background: #f1f5f9;
+      color: #334155;
+    }
+    .cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 15px;
+      font-weight: 650;
+      color: var(--card-dark);
+    }
+    .cta span {
+      transition: transform 0.18s ease;
+    }
+    .widget:hover .cta span {
+      transform: translateX(4px);
+    }
+    footer {
+      text-align: center;
+      padding: 20px 24px 28px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    @media (max-width: 780px) {
+      main { padding: 32px 16px 40px; }
+      .widgets { grid-template-columns: 1fr; gap: 18px; }
+      .widget { padding: 22px; }
+    }
+  </style>
 </head>
 <body>
-  <a class="skip-link" href="#main">К содержимому</a>
-  <header class="site-header">
-    <div class="category"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><div><strong>Homescapes<br> Expert</strong><p>Выбор стратегии</p></div></div>
-    <nav role="tablist" aria-label="Разделы системы" aria-orientation="vertical">
-      <button id="tab-consultation" role="tab" aria-selected="true" aria-controls="consultation" tabindex="0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 4h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-5 4V6a2 2 0 0 1 1-2Z"/></svg><span>Консультация</span></button>
-      <button id="tab-knowledge" role="tab" aria-selected="false" aria-controls="knowledge" tabindex="-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 5c-3-2-7-2-10-1v16c3-1 7-1 10 1 3-2 7-2 10-1V4c-3-1-7-1-10 1Zm0 0v16"/></svg><span>База знаний</span></button>
-      <button id="tab-database" role="tab" aria-selected="false" aria-controls="database" tabindex="-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 4 18 4 18 0V5M3 12c0 4 18 4 18 0"/></svg><span>Рабочая база</span></button>
-    </nav>
-    <div class="projects-section" aria-label="Другие проекты">
-      <p class="projects-label">Второй проект</p>
-      <a class="project-widget" href="./diplom/">
-        <span class="project-widget-badge">Диплом · НИР</span>
-        <strong>Аналитика МГТУ</strong>
-        <span class="project-widget-desc">Сравнение программ для абитуриентов →</span>
+  <main>
+    <header class="hero">
+      <p class="eyebrow">МГТУ им. Н.Э. Баумана · Анна Курская</p>
+      <h1>Проекты</h1>
+      <p class="subtitle">Выберите проект, чтобы открыть веб-приложение:</p>
+    </header>
+
+    <section class="widgets" aria-label="Список проектов">
+      <a class="widget widget--homescapes" href="./homescapes.html">
+        <div class="widget-top">
+          <div class="widget-icon" aria-hidden="true">
+            <span class="brand-tiles"><i></i><i></i><i></i><i></i></span>
+          </div>
+          <span class="badge">Экспертная система · ОИС</span>
+        </div>
+        <h2>Homescapes Expert</h2>
+        <p>
+          Учебная экспертная система выбора тактики и стратегии: прямой логический вывод,
+          интерактивная консультация, база знаний из 20 стратегий и объяснение рекомендаций.
+        </p>
+        <ul class="tags">
+          <li>JavaScript</li>
+          <li>База знаний</li>
+          <li>Прямой вывод</li>
+        </ul>
+        <div class="cta">Открыть Homescapes Expert <span aria-hidden="true">→</span></div>
       </a>
-    </div>
-    <p class="sidebar-footer">Учебный проект по ОИС</p>
-  </header>
-  <main id="main">
-    <div id="loading" role="status">Загружаем базу знаний…</div>
-    <div id="load-error" class="error" role="alert" hidden>
-      <h1>Не удалось загрузить базу знаний</h1>
-      <p>Открытие через file:// не поддерживается. Запустите локальный сервер в папке проекта: <code>python -m http.server 8000</code>, затем откройте <a href="http://localhost:8000">http://localhost:8000</a>.</p>
-      <p>Если сервер уже запущен, проверьте доступность файлов data/entities.json, data/questions.json и data/rules.json и обновите страницу.</p>
-    </div>
-    <section id="consultation" role="tabpanel" aria-labelledby="tab-consultation"></section>
-    <section id="knowledge" role="tabpanel" aria-labelledby="tab-knowledge" hidden></section>
-    <section id="database" role="tabpanel" aria-labelledby="tab-database" hidden></section>
+
+      <a class="widget widget--diplom" href="./diplom/">
+        <div class="widget-top">
+          <div class="widget-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 3v18h18"/>
+              <path d="M7 16v-5"/>
+              <path d="M12 16V8"/>
+              <path d="M17 16v-9"/>
+            </svg>
+          </div>
+          <span class="badge">Диплом · НИР</span>
+        </div>
+        <h2>Аналитика программ МГТУ</h2>
+        <p>
+          Интерактивная платформа дескриптивного анализа образовательных программ МГТУ им. Н.Э. Баумана
+          для абитуриентов: сравнение 2–5 программ, учебные планы и статистика проходных баллов.
+        </p>
+        <ul class="tags">
+          <li>React + TypeScript</li>
+          <li>Python · Pandas / SciPy</li>
+          <li>PostgreSQL</li>
+        </ul>
+        <div class="cta">Открыть дипломный проект <span aria-hidden="true">→</span></div>
+      </a>
+    </section>
   </main>
-  <p id="announcement" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></p>
-  <noscript><p class="error">Для работы экспертной системы включите JavaScript в браузере.</p></noscript>
-  <footer class="site-footer"><span>Учебный проект · Основы интеллектуальных систем</span><span>Оригинальные SVG-схемы игрового поля</span><span>Условные экспертные оценки · Шкала 1–5</span></footer>
-  <script>
-    // Проверка протокола выполняется до импорта модулей: file:// блокирует их загрузку.
-    function showStartupError() {
-      document.getElementById('loading').hidden = true;
-      document.getElementById('load-error').hidden = false;
-    }
-    if (location.protocol === 'file:') showStartupError();
-    else import('./js/app.js').catch(showStartupError);
-  </script>
+
+  <footer>AnnaKurskaya.github.io · Учебные и научно-исследовательские работы</footer>
 </body>
 </html>
