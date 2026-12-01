@@ -31,6 +31,7 @@ jobs:
           mkdir _site
           cp index.html style.css .nojekyll _site/
           cp -R js data img _site/
+          if [ -d diplom ]; then cp -R diplom _site/; fi
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Upload artifact
